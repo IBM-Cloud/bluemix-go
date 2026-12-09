@@ -43,7 +43,7 @@ var _ = Describe("ServiceKeys", func() {
 											"password":"[PRIVATE DATA HIDDEN]",
 											"host": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com",
 											"port": 443,
-											"url": "https://c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix:8b54e955ebd83c07e1f6cb78edeece5ad53f92ffa75962daa0087265768f4ee6@c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com"
+											"url": "https://example-user:example-password@example-host.cloudant.com"
 										},
 										"service_instance_url": "/v2/service_instances/f91adfe2-76c9-4649-939e-b01c37a3704c"
 									}
@@ -107,7 +107,7 @@ var _ = Describe("ServiceKeys", func() {
 										"password":"[PRIVATE DATA HIDDEN]",
 										"host": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com",
 										"port": 443,
-										"url": "https://c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix:8b54e955ebd83c07e1f6cb78edeece5ad53f92ffa75962daa0087265768f4ee6@c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com"
+										"url": "https://example-user:example-password@example-host.cloudant.com"
 									},
 									"service_instance_url": "/v2/service_instances/f91adfe2-76c9-4649-939e-b01c37a3704c"
 								}
@@ -219,7 +219,7 @@ var _ = Describe("Service Key by Name", func() {
 											"password":"[PRIVATE DATA HIDDEN]",
 											"host": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com",
 											"port": 443,
-											"url": "https://c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix:8b54e955ebd83c07e1f6cb78edeece5ad53f92ffa75962daa0087265768f4ee6@c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com"
+											"url": "https://example-user:example-password@example-host.cloudant.com"
 										},
 										"service_instance_url": "/v2/service_instances/f91adfe2-76c9-4649-939e-b01c37a3704c"
 									}
