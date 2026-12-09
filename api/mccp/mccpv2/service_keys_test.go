@@ -39,9 +39,9 @@ var _ = Describe("ServiceKeys", func() {
 										"name": "testkey",
 										"service_instance_guid": "f91adfe2-76c9-4649-939e-b01c37a3704c",
 										"credentials": {
-											"username": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix",
+											"username": "example-user",
 											"password":"[PRIVATE DATA HIDDEN]",
-											"host": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com",
+											"host": "example-host.cloudant.com",
 											"port": 443,
 											"url": "https://example-user:example-password@example-host.cloudant.com"
 										},
@@ -103,9 +103,9 @@ var _ = Describe("ServiceKeys", func() {
 									"name": "testkey",
 									"service_instance_guid": "f91adfe2-76c9-4649-939e-b01c37a3704c",
 									"credentials": {
-										"username": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix",
+										"username": "example-user",
 										"password":"[PRIVATE DATA HIDDEN]",
-										"host": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com",
+										"host": "example-host.cloudant.com",
 										"port": 443,
 										"url": "https://example-user:example-password@example-host.cloudant.com"
 									},
@@ -215,9 +215,9 @@ var _ = Describe("Service Key by Name", func() {
 										"name": "testkey",
 										"service_instance_guid": "f91adfe2-76c9-4649-939e-b01c37a3704c",
 										"credentials": {
-											"username": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix",
+											"username": "example-user",
 											"password":"[PRIVATE DATA HIDDEN]",
-											"host": "c59f2b23-c2ee-4bc2-baad-2d231da22c01-bluemix.cloudant.com",
+											"host": "example-host.cloudant.com",
 											"port": 443,
 											"url": "https://example-user:example-password@example-host.cloudant.com"
 										},
